@@ -1,6 +1,6 @@
-# Neurotheory: delayed-copy memory
+# NeuroTheory: memory in linear decay models
 
-This research prototype explores memory in small, idealized dynamical systems. NT-001 asks whether coupling a memory trace to a delayed copy can change how well it recovers previous inputs in a linear stochastic model. This release contains a small synthetic reproduction, not a biological model validation.
+NT-001 compares a weighted mixture of parallel linear decay processes with a single decay matched for stationary output variance. In the documented white-input model, the mixture trades some short-lag recall for stronger long-lag recall without increasing total squared correlation. This is a synthetic mathematical example, not validation of a model of human or biological memory.
 
 - [Model, assumptions, and derivation](research/NT-001/theory.md)
 - [Reading list and leads for future validation](research/NT-001/literature.md)
@@ -11,7 +11,7 @@ Tested with Python 3.12.16. These commands use only the standard library; no ext
 
 ```sh
 python3 -m unittest discover -s tests -v
-python3 research/NT-001/experiment.py > experiment-output.json
+python3 research/NT-001/experiment.py
 python3 research/NT-001/dual.py
 ```
 
